@@ -1,0 +1,18 @@
+# Core ML & Deep Learning (CUDA 12.4 wheel used locally for torch: torch==2.6.0+cu124)
+torch==2.6.0
+scikit-learn==1.10.0
+pandas==3.1.2
+numpy==2.5.5
+matplotlib==3.11.2
+scipy==1.18.1
+joblib==1.6.0
+requests==2.34.2
+
+# Notebooks, Testing & Report Generation
+jupyter==1.1.1
+nbconvert==7.18.0
+ipykernel==7.4.0
+pytest==9.2.0
+reportlab==5.1.3
+PyMuPDF==2.2
+pillow==13.0.0

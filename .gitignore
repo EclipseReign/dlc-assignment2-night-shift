@@ -1,0 +1,16 @@
+# Local datasets (excluded from Moodle ZIP and GitHub per Assignment 2 Section 5.0)
+data/
+*.zip
+
+# Python / Jupyter caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+
+# OS / IDE artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
