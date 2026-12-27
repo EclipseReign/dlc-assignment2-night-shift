@@ -1,0 +1,109 @@
+{
+  "n_rows": 235795,
+  "n_legit": 134850,
+  "n_phish": 100945,
+  "phish_pct": 42.8105,
+  "n_unique_domains": 220086,
+  "n_unique_domains_nowww": 219103,
+  "class_comparison": [
+    {
+      "Class": "Legitimate (0)",
+      "Count": 134850,
+      "Mean Len": 27.23,
+      "Median Len": 27.0,
+      "P95 Len": 36.0,
+      "Starts https:// (%)": 100.0,
+      "Contains www. (%)": 100.0,
+      "Ends with / (%)": 0.0
+    },
+    {
+      "Class": "Phishing (1)",
+      "Count": 100945,
+      "Mean Len": 46.24,
+      "Median Len": 34.0,
+      "P95 Len": 99.0,
+      "Starts https:// (%)": 48.74,
+      "Contains www. (%)": 41.45,
+      "Ends with / (%)": 36.47
+    }
+  ],
+  "split_summary": [
+    {
+      "Split": "Train (70%)",
+      "Rows": 165452,
+      "Unique Domains": 154060,
+      "Phishing (%)": 42.93
+    },
+    {
+      "Split": "Validation (15%)",
+      "Rows": 35380,
+      "Unique Domains": 33013,
+      "Phishing (%)": 42.66
+    },
+    {
+      "Split": "Test (15%)",
+      "Rows": 34963,
+      "Unique Domains": 33013,
+      "Phishing (%)": 42.4
+    }
+  ],
+  "zero_overlap": {
+    "tr_va": 0,
+    "tr_te": 0,
+    "va_te": 0
+  },
+  "raw_vocab_size": 666229,
+  "norm_vocab_size": 625059,
+  "tuning": [
+    {
+      "URL Mode": "Raw URL",
+      "C": 0.1,
+      "Val PR-AUC": 0.998543
+    },
+    {
+      "URL Mode": "Raw URL",
+      "C": 1.0,
+      "Val PR-AUC": 0.998892
+    },
+    {
+      "URL Mode": "Raw URL",
+      "C": 10.0,
+      "Val PR-AUC": 0.999141
+    },
+    {
+      "URL Mode": "Normalized (Format Check)",
+      "C": 10.0,
+      "Val PR-AUC": 0.946468
+    }
+  ],
+  "best_c": 10.0,
+  "raw_val_metrics": {
+    "threshold": 0.21221961081027985,
+    "pr_auc": 0.9991410068805437,
+    "f1": 0.99721059972106,
+    "precision": 0.9996671105193076,
+    "recall": 0.9947661322379754,
+    "fpr": 0.00024647540175490486,
+    "tn": 20281,
+    "fp": 5,
+    "fn": 79,
+    "tp": 15015,
+    "n_samples": 35380,
+    "n_positives": 15094
+  },
+  "norm_val_metrics": {
+    "threshold": 0.5419986844062805,
+    "pr_auc": 0.9464679381137758,
+    "f1": 0.8732643182701479,
+    "precision": 0.9355742296918768,
+    "recall": 0.818735921558235,
+    "fpr": 0.04195011337868481,
+    "tn": 19435,
+    "fp": 851,
+    "fn": 2736,
+    "tp": 12358,
+    "n_samples": 35380,
+    "n_positives": 15094
+  },
+  "format_check_pr_auc_delta": -0.052673
+}
