@@ -1,0 +1,500 @@
+{
+  "sample_size": 150000,
+  "n_normal": 145608,
+  "n_anomaly": 4392,
+  "anomaly_pct": 2.928,
+  "seq_len_stats": {
+    "median": 19.0,
+    "p95": 28.0,
+    "p99": 32.0,
+    "max": 298
+  },
+  "distinct_events": 29,
+  "vocab_size": 31,
+  "max_len": 32,
+  "trainable_params": 21553,
+  "pos_weight": 33.1574,
+  "best_epoch": 4,
+  "train_time_s": 91.51,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.3187215700348218,
+      "val_loss": 0.07420533548196157,
+      "val_pr_auc": 0.958832681482356
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.07559384922754196,
+      "val_loss": 0.051753655868106416,
+      "val_pr_auc": 0.9410417481606187
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.04345989480245681,
+      "val_loss": 0.05887113385332955,
+      "val_pr_auc": 0.9675020717566944
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.03762565601581619,
+      "val_loss": 0.030267061350080702,
+      "val_pr_auc": 0.9805293717430001
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.028294259556702204,
+      "val_loss": 0.02610084917048613,
+      "val_pr_auc": 0.9771646580579056
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.02575473608292994,
+      "val_loss": 0.025254496647251976,
+      "val_pr_auc": 0.9647821176563351
+    }
+  ],
+  "split_stats": [
+    {
+      "Split": "Train (70%)",
+      "Blocks": 105000,
+      "Anomalies": 3074,
+      "Anomaly (%)": 2.928,
+      "Unique Sequences": 6421
+    },
+    {
+      "Split": "Validation (15%)",
+      "Blocks": 22500,
+      "Anomalies": 659,
+      "Anomaly (%)": 2.929,
+      "Unique Sequences": 2372
+    },
+    {
+      "Split": "Test \u2014 All (15%)",
+      "Blocks": 22500,
+      "Anomalies": 659,
+      "Anomaly (%)": 2.929,
+      "Unique Sequences": 2431
+    },
+    {
+      "Split": "  Test \u2014 Seen in Train",
+      "Blocks": 21642,
+      "Anomalies": 492,
+      "Anomaly (%)": 2.273,
+      "Unique Sequences": 1609
+    },
+    {
+      "Split": "  Test \u2014 Unseen Sequence",
+      "Blocks": 858,
+      "Anomalies": 167,
+      "Anomaly (%)": 19.464,
+      "Unique Sequences": 822
+    }
+  ],
+  "test_seen_count": 21642,
+  "test_unseen_count": 858,
+  "count_val_metrics": {
+    "threshold": 0.7034933567047119,
+    "pr_auc": 0.9420403769534466,
+    "f1": 0.9777117384843982,
+    "precision": 0.9577874818049491,
+    "recall": 0.9984825493171472,
+    "fpr": 0.0013277780321413854,
+    "tn": 21812,
+    "fp": 29,
+    "fn": 1,
+    "tp": 658,
+    "n_samples": 22500,
+    "n_positives": 659
+  },
+  "lstm_val_metrics": {
+    "threshold": 0.9868760108947754,
+    "pr_auc": 0.9805293857858628,
+    "f1": 0.9765684051398338,
+    "precision": 0.9728915662650602,
+    "recall": 0.9802731411229135,
+    "fpr": 0.0008241380889153427,
+    "tn": 21823,
+    "fp": 18,
+    "fn": 13,
+    "tp": 646,
+    "n_samples": 22500,
+    "n_positives": 659
+  },
+  "count_test_all": {
+    "threshold": 0.7034933567047119,
+    "pr_auc": 0.949805343752346,
+    "f1": 0.9791356184798808,
+    "precision": 0.9619326500732065,
+    "recall": 0.9969650986342944,
+    "fpr": 0.0011904216839888284,
+    "tn": 21815,
+    "fp": 26,
+    "fn": 2,
+    "tp": 657,
+    "n_samples": 22500,
+    "n_positives": 659
+  },
+  "count_test_unseen": {
+    "threshold": 0.7034933567047119,
+    "pr_auc": 0.8900714689400625,
+    "f1": 0.9401709401709402,
+    "precision": 0.8967391304347826,
+    "recall": 0.9880239520958084,
+    "fpr": 0.027496382054992764,
+    "tn": 672,
+    "fp": 19,
+    "fn": 2,
+    "tp": 165,
+    "n_samples": 858,
+    "n_positives": 167
+  },
+  "lstm_test_all": {
+    "threshold": 0.9868760108947754,
+    "pr_auc": 0.9884398767112673,
+    "f1": 0.9740853658536585,
+    "precision": 0.9785604900459418,
+    "recall": 0.9696509863429439,
+    "fpr": 0.0006409962913785999,
+    "tn": 21827,
+    "fp": 14,
+    "fn": 20,
+    "tp": 639,
+    "n_samples": 22500,
+    "n_positives": 659
+  },
+  "lstm_test_unseen": {
+    "threshold": 0.9868760108947754,
+    "pr_auc": 0.9610863504501921,
+    "f1": 0.9212121212121211,
+    "precision": 0.9325153374233128,
+    "recall": 0.9101796407185628,
+    "fpr": 0.015918958031837915,
+    "tn": 680,
+    "fp": 11,
+    "fn": 15,
+    "tp": 152,
+    "n_samples": 858,
+    "n_positives": 167
+  },
+  "order_test_all": {
+    "threshold": 0.9868760108947754,
+    "pr_auc": 0.04070547301125744,
+    "f1": 0.08428461076302463,
+    "precision": 0.0446688500727802,
+    "recall": 0.7450682852807283,
+    "fpr": 0.4807930039833341,
+    "tn": 11340,
+    "fp": 10501,
+    "fn": 168,
+    "tp": 491,
+    "n_samples": 22500,
+    "n_positives": 659
+  },
+  "order_test_unseen": {
+    "threshold": 0.9868760108947754,
+    "pr_auc": 0.2231949868775423,
+    "f1": 0.3193798449612403,
+    "precision": 0.21548117154811716,
+    "recall": 0.6167664670658682,
+    "fpr": 0.5426917510853835,
+    "tn": 316,
+    "fp": 375,
+    "fn": 64,
+    "tp": 103,
+    "n_samples": 858,
+    "n_positives": 167
+  },
+  "order_delta_pr_auc_all": -0.947734,
+  "order_delta_pr_auc_unseen": -0.737891,
+  "cases": [
+    {
+      "title": "Detected Anomaly #1 (True Positive)",
+      "block_id": "blk_9072125597345387464",
+      "lstm_score": 0.99995,
+      "count_score": 1.0,
+      "lstm_pred": 1,
+      "seen_in_train": false,
+      "length": 28,
+      "events": [
+        "E5",
+        "E5",
+        "E5",
+        "E22",
+        "E25",
+        "E11",
+        "E9",
+        "E11",
+        "E9",
+        "E11",
+        "E9",
+        "E26",
+        "E26",
+        "E26",
+        "E18",
+        "E5",
+        "E16",
+        "E6",
+        "E26",
+        "E21",
+        "E23",
+        "E23",
+        "E23",
+        "E23",
+        "E21",
+        "E21",
+        "E20",
+        "E21"
+      ],
+      "templates": [
+        {
+          "event": "E5",
+          "count": 4,
+          "template": "[*]Receiving block[*]src:[*]dest:[*]"
+        },
+        {
+          "event": "E22",
+          "count": 1,
+          "template": "[*]BLOCK* NameSystem[*]allocateBlock:[*]"
+        },
+        {
+          "event": "E25",
+          "count": 1,
+          "template": "[*]BLOCK* ask[*]to replicate[*]to[*]"
+        },
+        {
+          "event": "E11",
+          "count": 3,
+          "template": "[*]PacketResponder[*]for block[*]terminating[*]"
+        },
+        {
+          "event": "E9",
+          "count": 3,
+          "template": "[*]Received block[*]of size[*]from[*]"
+        },
+        {
+          "event": "E26",
+          "count": 4,
+          "template": "[*]BLOCK* NameSystem[*]addStoredBlock: blockMap updated:[*]is added to[*]size[*]"
+        },
+        {
+          "event": "E18",
+          "count": 1,
+          "template": "[*]Starting thread to transfer block[*]to[*]"
+        },
+        {
+          "event": "E16",
+          "count": 1,
+          "template": "[*]:Transmitted block[*]to[*]"
+        },
+        {
+          "event": "E6",
+          "count": 1,
+          "template": "[*]Received block[*]src:[*]dest:[*]of size[*]"
+        },
+        {
+          "event": "E21",
+          "count": 4,
+          "template": "[*]Deleting block[*]file[*]"
+        },
+        {
+          "event": "E23",
+          "count": 4,
+          "template": "[*]BLOCK* NameSystem[*]delete:[*]is added to invalidSet of[*]"
+        },
+        {
+          "event": "E20",
+          "count": 1,
+          "template": "[*]Unexpected error trying to delete block[*]BlockInfo not found in volumeMap[*]"
+        }
+      ]
+    },
+    {
+      "title": "Detected Anomaly #2 (True Positive)",
+      "block_id": "blk_8340881995241460958",
+      "lstm_score": 0.99986,
+      "count_score": 1.0,
+      "lstm_pred": 1,
+      "seen_in_train": false,
+      "length": 25,
+      "events": [
+        "E5",
+        "E5",
+        "E22",
+        "E5",
+        "E11",
+        "E9",
+        "E9",
+        "E26",
+        "E26",
+        "E11",
+        "E9",
+        "E11",
+        "E26",
+        "E4",
+        "E3",
+        "E4",
+        "E2",
+        "E23",
+        "E23",
+        "E23",
+        "E21",
+        "E21",
+        "E20",
+        "E21",
+        "E20"
+      ],
+      "templates": [
+        {
+          "event": "E5",
+          "count": 3,
+          "template": "[*]Receiving block[*]src:[*]dest:[*]"
+        },
+        {
+          "event": "E22",
+          "count": 1,
+          "template": "[*]BLOCK* NameSystem[*]allocateBlock:[*]"
+        },
+        {
+          "event": "E11",
+          "count": 3,
+          "template": "[*]PacketResponder[*]for block[*]terminating[*]"
+        },
+        {
+          "event": "E9",
+          "count": 3,
+          "template": "[*]Received block[*]of size[*]from[*]"
+        },
+        {
+          "event": "E26",
+          "count": 3,
+          "template": "[*]BLOCK* NameSystem[*]addStoredBlock: blockMap updated:[*]is added to[*]size[*]"
+        },
+        {
+          "event": "E4",
+          "count": 2,
+          "template": "[*]Got exception while serving[*]to[*]"
+        },
+        {
+          "event": "E3",
+          "count": 1,
+          "template": "[*]Served block[*]to[*]"
+        },
+        {
+          "event": "E2",
+          "count": 1,
+          "template": "[*]Verification succeeded for[*]"
+        },
+        {
+          "event": "E23",
+          "count": 3,
+          "template": "[*]BLOCK* NameSystem[*]delete:[*]is added to invalidSet of[*]"
+        },
+        {
+          "event": "E21",
+          "count": 3,
+          "template": "[*]Deleting block[*]file[*]"
+        },
+        {
+          "event": "E20",
+          "count": 2,
+          "template": "[*]Unexpected error trying to delete block[*]BlockInfo not found in volumeMap[*]"
+        }
+      ]
+    },
+    {
+      "title": "Missed Anomaly #1 (False Negative)",
+      "block_id": "blk_-8692505341300910301",
+      "lstm_score": 0.00187,
+      "count_score": 0.99897,
+      "lstm_pred": 0,
+      "seen_in_train": false,
+      "length": 26,
+      "events": [
+        "E22",
+        "E5",
+        "E5",
+        "E5",
+        "E26",
+        "E27",
+        "E26",
+        "E11",
+        "E9",
+        "E11",
+        "E9",
+        "E11",
+        "E9",
+        "E26",
+        "E4",
+        "E3",
+        "E4",
+        "E2",
+        "E2",
+        "E2",
+        "E23",
+        "E23",
+        "E23",
+        "E21",
+        "E21",
+        "E21"
+      ],
+      "templates": [
+        {
+          "event": "E22",
+          "count": 1,
+          "template": "[*]BLOCK* NameSystem[*]allocateBlock:[*]"
+        },
+        {
+          "event": "E5",
+          "count": 3,
+          "template": "[*]Receiving block[*]src:[*]dest:[*]"
+        },
+        {
+          "event": "E26",
+          "count": 3,
+          "template": "[*]BLOCK* NameSystem[*]addStoredBlock: blockMap updated:[*]is added to[*]size[*]"
+        },
+        {
+          "event": "E27",
+          "count": 1,
+          "template": "[*]BLOCK* NameSystem[*]addStoredBlock: Redundant addStoredBlock request received for[*]on[*]size[*]"
+        },
+        {
+          "event": "E11",
+          "count": 3,
+          "template": "[*]PacketResponder[*]for block[*]terminating[*]"
+        },
+        {
+          "event": "E9",
+          "count": 3,
+          "template": "[*]Received block[*]of size[*]from[*]"
+        },
+        {
+          "event": "E4",
+          "count": 2,
+          "template": "[*]Got exception while serving[*]to[*]"
+        },
+        {
+          "event": "E3",
+          "count": 1,
+          "template": "[*]Served block[*]to[*]"
+        },
+        {
+          "event": "E2",
+          "count": 3,
+          "template": "[*]Verification succeeded for[*]"
+        },
+        {
+          "event": "E23",
+          "count": 3,
+          "template": "[*]BLOCK* NameSystem[*]delete:[*]is added to invalidSet of[*]"
+        },
+        {
+          "event": "E21",
+          "count": 3,
+          "template": "[*]Deleting block[*]file[*]"
+        }
+      ]
+    }
+  ]
+}
