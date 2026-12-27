@@ -1,0 +1,7 @@
+{
+  "selection_policy": "Validation maximum positive F1 (seed=42; test split never used for tuning)",
+  "url_tfidf_logreg": 0.21221961081027985,
+  "url_char_cnn": 0.23983362317085266,
+  "hdfs_count_logreg": 0.7034933567047119,
+  "hdfs_lstm": 0.9868760108947754
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "id": "T1_1",
+    "notebook": "01_urls_baseline.ipynb",
+    "execution_count": 2,
+    "path": "screenshots\\T1_1.png",
+    "width": 1026,
+    "height": 1902
+  },
+  {
+    "id": "T1_2",
+    "notebook": "01_urls_baseline.ipynb",
+    "execution_count": 3,
+    "path": "screenshots\\T1_2.png",
+    "width": 1026,
+    "height": 815
+  },
+  {
+    "id": "T1_3",
+    "notebook": "01_urls_baseline.ipynb",
+    "execution_count": 4,
+    "path": "screenshots\\T1_3.png",
+    "width": 1026,
+    "height": 1884
+  },
+  {
+    "id": "T2_1",
+    "notebook": "02_char_cnn.ipynb",
+    "execution_count": 2,
+    "path": "screenshots\\T2_1.png",
+    "width": 1026,
+    "height": 576
+  },
+  {
+    "id": "T2_2",
+    "notebook": "02_char_cnn.ipynb",
+    "execution_count": 3,
+    "path": "screenshots\\T2_2.png",
+    "width": 1026,
+    "height": 1488
+  },
+  {
+    "id": "T2_3",
+    "notebook": "02_char_cnn.ipynb",
+    "execution_count": 4,
+    "path": "screenshots\\T2_3.png",
+    "width": 1026,
+    "height": 748
+  },
+  {
+    "id": "T2_4",
+    "notebook": "02_char_cnn.ipynb",
+    "execution_count": 5,
+    "path": "screenshots\\T2_4.png",
+    "width": 1027,
+    "height": 2291
+  },
+  {
+    "id": "T3_1",
+    "notebook": "03_redteam.ipynb",
+    "execution_count": 1,
+    "path": "screenshots\\T3_1.png",
+    "width": 1027,
+    "height": 1548
+  },
+  {
+    "id": "T4_1",
+    "notebook": "04_hdfs_rnn.ipynb",
+    "execution_count": 1,
+    "path": "screenshots\\T4_1.png",
+    "width": 1026,
+    "height": 1953
+  },
+  {
+    "id": "T4_2",
+    "notebook": "04_hdfs_rnn.ipynb",
+    "execution_count": 3,
+    "path": "screenshots\\T4_2.png",
+    "width": 1026,
+    "height": 712
+  },
+  {
+    "id": "T4_3",
+    "notebook": "04_hdfs_rnn.ipynb",
+    "execution_count": 4,
+    "path": "screenshots\\T4_3.png",
+    "width": 1026,
+    "height": 2405
+  },
+  {
+    "id": "T4_4",
+    "notebook": "04_hdfs_rnn.ipynb",
+    "execution_count": 5,
+    "path": "screenshots\\T4_4.png",
+    "width": 1026,
+    "height": 1158
+  },
+  {
+    "id": "T4_5",
+    "notebook": "04_hdfs_rnn.ipynb",
+    "execution_count": 6,
+    "path": "screenshots\\T4_5.png",
+    "width": 1026,
+    "height": 778
+  },
+  {
+    "id": "T4_6",
+    "notebook": "04_hdfs_rnn.ipynb",
+    "execution_count": 7,
+    "path": "screenshots\\T4_6.png",
+    "width": 1026,
+    "height": 2191
+  },
+  {
+    "id": "T5_1",
+    "notebook": "05_handover.ipynb",
+    "execution_count": 1,
+    "path": "screenshots\\T5_1.png",
+    "width": 1026,
+    "height": 1521
+  }
+]
