@@ -137,3 +137,44 @@ def test_validation_max_f1_threshold_and_metrics():
     assert best["f1"] == 1.0 and best["fpr"] == 0.0 and best["pr_auc"] == 1.0
     m = compute_metrics(y_true, y_prob, best["threshold"])
     assert m["tp"] == 3 and m["fp"] == 0 and m["fn"] == 0 and m["tn"] == 4
+
+
+def test_predict_cli_works_on_url_and_events_csvs(tmp_path: Path):
+    import subprocess
+
+    models_dir = ROOT / "models"
+    if not (models_dir / "char_cnn.pt").exists() or not (models_dir / "hdfs_lstm.pt").exists():
+        return
+
+    # 1. URL CSV test (including very short/empty edge case)
+    url_in = tmp_path / "urls.csv"
+    url_out = tmp_path / "urls_out.csv"
+    pd.DataFrame({"url": ["https://www.example-safe.org", "http://bad.test/a/b/", ""]}).to_csv(url_in, index=False)
+    subprocess.run(
+        [sys.executable, str(ROOT / "predict.py"), str(url_in), str(url_out)],
+        check=True,
+    )
+    df_u = pd.read_csv(url_out)
+    assert {"url", "score", "alert"}.issubset(df_u.columns)
+    assert len(df_u) == 3
+    assert ((df_u["score"] >= 0.0) & (df_u["score"] <= 1.0)).all()
+    assert set(df_u["alert"].unique()).issubset({0, 1})
+
+    # 2. HDFS events CSV test (space-separated, bracketed, and empty edge case)
+    log_in = tmp_path / "logs.csv"
+    log_out = tmp_path / "logs_out.csv"
+    pd.DataFrame(
+        {
+            "BlockId": ["b1", "b2", "b3"],
+            "events": ["E5 E22 E5 E5 E11 E9 E26", "[E5,E22,E7,E25]", ""],
+        }
+    ).to_csv(log_in, index=False)
+    subprocess.run(
+        [sys.executable, str(ROOT / "predict.py"), "--input", str(log_in), "--output", str(log_out)],
+        check=True,
+    )
+    df_l = pd.read_csv(log_out)
+    assert {"BlockId", "events", "score", "alert"}.issubset(df_l.columns)
+    assert len(df_l) == 3
+    assert ((df_l["score"] >= 0.0) & (df_l["score"] <= 1.0)).all()
+    assert set(df_l["alert"].unique()).issubset({0, 1})

@@ -1,0 +1,20 @@
+{
+  "model_sizes_mb": {
+    "char_cnn.pt": 0.096,
+    "hdfs_count_logreg.joblib": 0.001,
+    "hdfs_lstm.pt": 0.09,
+    "tfidf_logreg_baseline.joblib": 7.589
+  },
+  "total_models_mb": 7.776,
+  "url_test_alerts_per_10k": 4228.8,
+  "url_test_fp_per_10k_legit": 3.0,
+  "url_norm_fp_per_10k_legit": 419.5,
+  "hdfs_test_alerts_per_10k": 290.2,
+  "hdfs_test_fp_per_10k_norm": 6.4,
+  "hdfs_unseen_fp_per_10k_norm": 159.2,
+  "sample20_exact_matches": 20,
+  "sample20_true_anomalies": 0,
+  "sample20_alerts": 0,
+  "ciso_brief": "We recommend deploying the HDFS LSTM log anomaly detector immediately for automated cluster alerting, paired with the event-count logistic regression baseline as a low-cost shadow check for early-sequence faults. On unseen HDFS blocks, the LSTM achieves 0.988 PR-AUC (0.961 on novel sequences) and generates roughly 290 alerts per 10,000 blocks with only ~6 false alarms per 10,000 normal blocks. Conversely, keep the character-level URL CNN in shadow monitoring rather than inline mail blocking. Although it yields ~3 false alarms per 10,000 PhiUSIIL-style homepage links (0.03% FPR), Task 3 red-teaming exposed a critical shortcut dependency on https://www. root formatting\u2014causing 5/5 phishing evasions and 5/5 legitimate deep-link false alarms, projecting 420+ false alarms per 10,000 corporate emails. Next step: normalize URL prefixes and retrain on real university mail logs plus HTTPS phishing examples before inline rollout.",
+  "ciso_brief_words": 134
+}
