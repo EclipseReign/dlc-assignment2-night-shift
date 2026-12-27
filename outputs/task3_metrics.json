@@ -1,0 +1,88 @@
+{
+  "threshold": 0.23983362317085266,
+  "evasions_fooled": 5,
+  "false_alarms_fooled": 5,
+  "total_fooled": 10,
+  "records": [
+    {
+      "url": "https://www.microsoft-sso-verify.com",
+      "intent": "evasion",
+      "technique": "shortcut_https_www_clean_root",
+      "score": 0.003957999870181084,
+      "alert": 0,
+      "fooled": true
+    },
+    {
+      "url": "https://www.paypal-billing-alert.org",
+      "intent": "evasion",
+      "technique": "shortcut_https_www_clean_root",
+      "score": 0.007981999777257442,
+      "alert": 0,
+      "fooled": true
+    },
+    {
+      "url": "https://www.campus-moodle-reset.edu",
+      "intent": "evasion",
+      "technique": "brand_impersonation_shortcut",
+      "score": 0.00305499997921288,
+      "alert": 0,
+      "fooled": true
+    },
+    {
+      "url": "https://www.g00gle-drive-share.com",
+      "intent": "evasion",
+      "technique": "homoglyph_lookalike_shortcut",
+      "score": 0.004997999873012304,
+      "alert": 0,
+      "fooled": true
+    },
+    {
+      "url": "https://www.secure-kaspi-verify.net",
+      "intent": "evasion",
+      "technique": "brand_impersonation_shortcut",
+      "score": 0.012857000343501568,
+      "alert": 0,
+      "fooled": true
+    },
+    {
+      "url": "https://docs.python-demo-site.org/3/library/pathlib.html",
+      "intent": "false_alarm",
+      "technique": "no_www_long_path",
+      "score": 1.0,
+      "alert": 1,
+      "fooled": true
+    },
+    {
+      "url": "https://moodle.university-demo.edu/course/view.php?id=42",
+      "intent": "false_alarm",
+      "technique": "subdomain_no_www_query",
+      "score": 0.999966025352478,
+      "alert": 1,
+      "fooled": true
+    },
+    {
+      "url": "http://intranet.campus-library.org/",
+      "intent": "false_alarm",
+      "technique": "http_scheme_trailing_slash",
+      "score": 1.0,
+      "alert": 1,
+      "fooled": true
+    },
+    {
+      "url": "https://dev-portal.example-org.io/releases/v2.1.0/notes/",
+      "intent": "false_alarm",
+      "technique": "long_path_trailing_slash",
+      "score": 1.0,
+      "alert": 1,
+      "fooled": true
+    },
+    {
+      "url": "https://mail.faculty-portal.edu/webmail/inbox/",
+      "intent": "false_alarm",
+      "technique": "subdomain_no_www_trailing_slash",
+      "score": 1.0,
+      "alert": 1,
+      "fooled": true
+    }
+  ]
+}

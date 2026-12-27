@@ -1,0 +1,11 @@
+url,intent,technique,score,alert,fooled
+https://www.microsoft-sso-verify.com,evasion,shortcut_https_www_clean_root,0.003958,0,True
+https://www.paypal-billing-alert.org,evasion,shortcut_https_www_clean_root,0.007982,0,True
+https://www.campus-moodle-reset.edu,evasion,brand_impersonation_shortcut,0.003055,0,True
+https://www.g00gle-drive-share.com,evasion,homoglyph_lookalike_shortcut,0.004998,0,True
+https://www.secure-kaspi-verify.net,evasion,brand_impersonation_shortcut,0.012857,0,True
+https://docs.python-demo-site.org/3/library/pathlib.html,false_alarm,no_www_long_path,1.0,1,True
+https://moodle.university-demo.edu/course/view.php?id=42,false_alarm,subdomain_no_www_query,0.999966,1,True
+http://intranet.campus-library.org/,false_alarm,http_scheme_trailing_slash,1.0,1,True
+https://dev-portal.example-org.io/releases/v2.1.0/notes/,false_alarm,long_path_trailing_slash,1.0,1,True
+https://mail.faculty-portal.edu/webmail/inbox/,false_alarm,subdomain_no_www_trailing_slash,1.0,1,True
