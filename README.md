@@ -51,12 +51,13 @@ Expected local paths:
    ```powershell
    python scripts/download_datasets.py
    ```
-3. **Execute the 5 notebooks in order:**
-   1. `notebooks/01_urls_baseline.ipynb` — Task 1 (PhiUSIIL EDA, domain split, TF-IDF baseline & format check)
-   2. `notebooks/02_char_cnn.ipynb` — Task 2 (PyTorch `CharURLCNN` training & single held-out Test benchmark)
-   3. `notebooks/03_redteam.ipynb` — Task 3 (10 manual synthetic red-team URLs)
-   4. `notebooks/04_hdfs_rnn.ipynb` — Task 4 (HDFS 150k stratified sample, Count baseline vs. `HDFSLogLSTM`, order test & 3 template cases)
-   5. `notebooks/05_handover.ipynb` — Task 5 (`predict.py` handover verification, forecast & CISO brief)
+3. **Execute the unified notebook end-to-end (`Restart & Run All`):**
+   - `notebooks/DLC_A2_Operation_Night_Shift.ipynb` — covers all 5 tasks sequentially:
+     - **Part 1 — Task 1:** PhiUSIIL EDA, domain-disjoint split, TF-IDF baseline & format check
+     - **Part 1 — Task 2:** PyTorch `CharURLCNN` training & single held-out Test benchmark
+     - **Part 1 — Task 3:** 10 manual synthetic red-team URLs (`redteam_urls.csv`)
+     - **Part 2 — Task 4:** HDFS 150k stratified sample, Count baseline vs. `HDFSLogLSTM`, order test & 3 template cases
+     - **Part 3 — Task 5:** `predict.py` handover verification, production forecast & CISO brief
 4. **Run automated anti-leakage & CLI unit tests:**
    ```powershell
    pytest -v

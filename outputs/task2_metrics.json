@@ -4,7 +4,7 @@
   "trainable_params": 23073,
   "pos_weight": 1.3295,
   "best_epoch": 4,
-  "train_time_s": 70.14,
+  "train_time_s": 85.32,
   "history": [
     {
       "epoch": 1,

@@ -3,7 +3,8 @@
     "char_cnn.pt": 0.096,
     "hdfs_count_logreg.joblib": 0.001,
     "hdfs_lstm.pt": 0.09,
-    "tfidf_logreg_baseline.joblib": 7.589
+    "tfidf_logreg_baseline.joblib": 7.589,
+    "thresholds.json": 0.0
   },
   "total_models_mb": 7.776,
   "url_test_alerts_per_10k": 4228.8,

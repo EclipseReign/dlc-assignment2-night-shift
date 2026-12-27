@@ -96,7 +96,9 @@ def main() -> None:
     print(f"Using headless browser: {browser}")
 
     manifest = []
-    for nb_path in sorted(NB_DIR.glob("0*.ipynb")):
+    unified = NB_DIR / "DLC_A2_Operation_Night_Shift.ipynb"
+    nb_paths = [unified] if unified.exists() else sorted(NB_DIR.glob("0*.ipynb"))
+    for nb_path in nb_paths:
         nb = nbformat.read(nb_path, as_version=4)
         for cell in nb.cells:
             tags = cell.get("metadata", {}).get("tags", [])

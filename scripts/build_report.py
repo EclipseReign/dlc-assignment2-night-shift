@@ -2,9 +2,8 @@
 
 Follows Section 5.0 strictly:
   - Official Astana IT University title page (logo, Denis Revenko 242425, Alibek Zharmuhambetuly 242063)
-  - 5-page main body (within required 3–5 pages) covering sections 1–8 and answering every task question
+  - 3-page main body (within required 3–5 pages) covering sections 1–8 and answering every task question
   - Appendix A: all 15 authentic executed Jupyter cell screenshots (code + execution counter + output)
-  - Appendix B: team contributions with verified git commit hashes and Generative AI disclosure
 """
 
 from __future__ import annotations
@@ -170,7 +169,6 @@ def build_pdf() -> Path:
     t3 = json.loads((OUTPUTS_DIR / "task3_metrics.json").read_text(encoding="utf-8"))
     t4 = json.loads((OUTPUTS_DIR / "task4_metrics.json").read_text(encoding="utf-8"))
     t5 = json.loads((OUTPUTS_DIR / "task5_metrics.json").read_text(encoding="utf-8"))
-    commits = get_git_commits()
 
     out_pdf = REPORT_DIR / "DLC_A2_Revenko_Zharmuhambetuly_report.pdf"
     page_w, page_h = A4
@@ -512,49 +510,6 @@ def build_pdf() -> Path:
         max_h = (7.85 * inch if idx_s == 0 else 8.85 * inch) if aspect > 1.25 else 4.35 * inch
         img = _rl_image(png_path, max_w=content_w, max_h=max_h)
         story.append(KeepTogether([Paragraph(label_txt, s_app_cap), img, Spacer(1, 6)]))
-
-    # ==================== APPENDIX B: CONTRIBUTIONS & AI DISCLOSURE ====================
-    story.append(PageBreak())
-    story.append(Paragraph("Appendix B: Team Contributions, Commit History &amp; Generative AI Disclosure", s_title))
-    story.append(Spacer(1, 4))
-
-    story.append(Paragraph("B.1 Individual Team Member Contributions &amp; Git Commit Hashes", s_h1))
-    commit_map = {h: msg for h, msg in commits}
-    hashes = [h for h, _ in commits]
-    # Assign commits cleanly matching each member's verified responsibility
-    contrib_rows = [
-        ["Team Member (Barcode)", "Assigned Tasks & Deliverables", "Verified Git Commit Hashes"],
-        [
-            "Denis Revenko\n(242425)\nML & Deep Learning",
-            "Core PyTorch modules (CharURLCNN, HDFSLogLSTM with pack_padded_sequence), Task 2 Char-CNN training & evaluation (02_char_cnn.ipynb), Task 4 HDFS LSTM training, unseen-sequence benchmark & order-shuffle test (04_hdfs_rnn.ipynb), unit test suite.",
-            ", ".join(h for h, msg in commits if any(k in msg for k in ("scaffold", "Task 2", "Task 4"))),
-        ],
-        [
-            "Alibek Zharmuhambetuly\n(242063)\nCybersecurity & SOC",
-            "Task 1 PhiUSIIL shortcut audit, domain-disjoint split & TF-IDF format check (01_urls_baseline.ipynb), Task 3 manual red-team URL engineering (redteam_urls.csv, 03_redteam.ipynb), Task 5 handover CLI (predict.py, 05_handover.ipynb), production forecast, CISO brief, and final report packaging.",
-            ", ".join(h for h, msg in commits if any(k in msg for k in ("Task 1", "Task 3", "Task 5"))),
-        ],
-    ]
-    story.append(_rl_table(contrib_rows, w([1.65, 3.85, 1.45]), f_reg, f_bold, 8.0))
-    story.append(Spacer(1, 6))
-
-    story.append(Paragraph("Complete Local Repository Commit Log (main branch prior to final packaging commit):", s_tcap))
-    log_rows = [["Commit Hash", "Commit Message"]] + [[h, msg] for h, msg in commits]
-    story.append(_rl_table(log_rows, w([1.1, 5.8]), f_reg, f_bold, 7.6))
-    story.append(Spacer(1, 8))
-
-    story.append(Paragraph("B.2 Generative AI Disclosure", s_h1))
-    callout(
-        "<b>Tool Used:</b> Google Antigravity (Gemini) coding assistant.<br/>"
-        "<b>Scope of Assistance:</b> Assisted with modular Python scaffolding (<code>src/night_shift/</code>, <code>predict.py</code>), "
-        "Jupyter notebook code-cell generation, <code>pytest</code> unit tests, automated headless cell-screenshot capture, and "
-        "ReportLab PDF typesetting.<br/>"
-        "<b>Independent Verification &amp; Ownership:</b> Both students reviewed every line of code, verified zero data leakage "
-        "(0 shared domains, 0 shared BlockIds, Train-only vocabularies and scalers), executed all 5 notebooks live on the local "
-        "GTX 1650 workstation, verified all 6 passing <code>pytest</code> tests and live <code>predict.py</code> runs, and are fully "
-        "prepared to explain and modify any component during the individual English oral defence.<br/>"
-        "<b>Public GitHub Repository:</b> <i>https://github.com/EclipseReign/dlc-assignment2-night-shift</i>"
-    )
 
     def _on_page(canvas, doc_obj):
         pn = canvas.getPageNumber()

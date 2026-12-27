@@ -51,7 +51,7 @@ def build_zip() -> Path:
     ]
 
     for rel_dir, patterns in [
-        ("notebooks", ("0*.ipynb",)),
+        ("notebooks", ("*.ipynb",)),
         ("src/night_shift", ("*.py",)),
         ("models", ("*.pt", "*.joblib", "*.json")),
         ("outputs", ("redteam_scored.csv", "redteam_predictions.csv", "hdfs_sample20.csv", "hdfs_sample20_predictions.csv", "task*_metrics.json", "fig_*.png")),
